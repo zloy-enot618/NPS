@@ -9,7 +9,7 @@ class Program
     {
         string choice = "";
         NPTCommands commands = new NPTCommands();
-        Console.Write("Выберите действие:\n1. Показать все запомненные вашим ПК WI-FI сети.\n2. Получить данные запомненной WI-FI сети по её имени.\n3. Выйти.");
+        Console.Write("Выберите действие:\n1. Показать все запомненные вашим ПК WI-FI сети.\n2. Получить данные запомненной WI-FI сети по её имени.\n3. Выйти.\nВведите свой выбор: ");
         choice = Console.ReadLine();
         switch (choice)
         {
